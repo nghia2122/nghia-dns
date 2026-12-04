@@ -41,9 +41,9 @@
           </dict>
         </array>
         <key>PayloadDescription</key>
-        <string>Cấu hình DNS giữ Gold và Đóng Băng Huy Hiệu riêng cho tài khoản Locket trongnghia2122.</string>
+        <string>Cấu hình DNS giữ Gold </string>
         <key>PayloadDisplayName</key>
-        <string>Locket Gold · GoldPass · trongnghia2122</string>
+        <string>Locket Gold · GoldPass </string>
         <key>PayloadIdentifier</key>
         <string>vn.csa.locket.dns.managed</string>
         <key>PayloadType</key>
@@ -57,9 +57,9 @@
       </dict>
     </array>
     <key>PayloadDescription</key>
-    <string>Cấu hình DNS giữ Gold và Đóng Băng Huy Hiệu riêng cho tài khoản Locket trongnghia2122.</string>
+    <string>Cấu hình DNS giữ Gold .</string>
     <key>PayloadDisplayName</key>
-    <string>Locket Gold · GoldPass · trongnghia2122</string>
+    <string>Locket Gold · GoldPass </string>
     <key>PayloadIdentifier</key>
     <string>vn.csa.locket.config</string>
     <key>PayloadOrganization</key>
